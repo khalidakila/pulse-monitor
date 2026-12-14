@@ -1,0 +1,1 @@
+{"name":"pulse-monitor","version":"2.0.0","private":true,"scripts":{"start":"node server.js","test":"node --test"},"dependencies":{"express":"^5.1.0"},"engines":{"node":">=22.13.0"}}
